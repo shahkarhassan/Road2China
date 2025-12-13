@@ -464,6 +464,53 @@
     margin-bottom: 30px;
     text-align: center;
   }
+
+  /* Founder section mobile fixes */
+  .founder_section .col-lg-6 {
+    padding: 20px !important;
+  }
+
+  .founder_section h2 {
+    font-size: 2rem !important;
+    text-align: center !important;
+  }
+
+  .founder_section p {
+    text-align: center !important;
+  }
+
+  .founder_section a[href="#contact"] {
+    display: block !important;
+    text-align: center !important;
+    margin: 0 auto 30px auto !important;
+    width: fit-content !important;
+  }
+
+  .founder-features {
+    margin-top: 15px !important;
+  }
+
+  .founder-features>div {
+    flex-direction: row !important;
+    justify-content: center !important;
+    flex-wrap: nowrap !important;
+  }
+
+  /* Floating card mobile */
+  .founder_section [style*="position: absolute"] {
+    position: relative !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 20px auto 0 auto !important;
+    max-width: 250px !important;
+    text-align: center !important;
+  }
+
+  /* Center signature on mobile */
+  .founder_section [style*="position: absolute"] div[style*="cursive"] {
+    text-align: center !important;
+  }
 }
 
 /* Small Mobile (576px and below) */
