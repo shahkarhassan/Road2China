@@ -45,10 +45,11 @@
   .navbar-toggler {
     display: flex !important;
     flex-direction: column;
-    justify-content: space-between;
-    width: 26px;
-    height: 18px;
-    padding: 0;
+    justify-content: center;
+    align-items: center;
+    width: 32px;
+    height: 32px;
+    padding: 6px;
     border: none;
     background: transparent;
     cursor: pointer;
@@ -57,6 +58,7 @@
     flex-shrink: 0;
     margin-left: 8px;
     outline: none;
+    gap: 4px;
   }
 
   .navbar-toggler:focus {
@@ -70,14 +72,22 @@
 
   .navbar-toggler span {
     display: block !important;
-    width: 100%;
-    height: 2.5px;
-    min-height: 2.5px;
+    width: 20px;
+    height: 2px;
+    min-height: 2px;
     background-color: #1a1a1a !important;
     border-radius: 2px;
     opacity: 1 !important;
     visibility: visible !important;
     transition: background-color 0.2s ease;
+    margin: 0 !important;
+    position: static !important;
+  }
+
+  /* Remove pseudo elements - we use 3 actual span elements */
+  .navbar-toggler span::before,
+  .navbar-toggler span::after {
+    display: none !important;
   }
 
   /* Reset to black when not hovering */
