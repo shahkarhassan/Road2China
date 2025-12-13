@@ -62,6 +62,7 @@
       opacity: 0;
       visibility: hidden;
     }
+
     html.styles-loaded {
       opacity: 1;
       visibility: visible;
@@ -158,7 +159,8 @@
 
 <body>
   <!-- Skip to main content link for accessibility -->
-  <a href="#main-content" class="skip-link" style="position: absolute; top: -40px; left: 0; background: #dd2128; color: white; padding: 8px; text-decoration: none; z-index: 100;">
+  <a href="#main-content" class="skip-link"
+    style="position: absolute; top: -40px; left: 0; background: #dd2128; color: white; padding: 8px; text-decoration: none; z-index: 100;">
     Skip to main content
   </a>
   <style>
@@ -283,9 +285,12 @@
     </header>
     <!-- Breadcrumb Navigation for SEO -->
     <nav aria-label="Breadcrumb" style="margin-bottom: 10px;">
-      <ol itemscope itemtype="https://schema.org/BreadcrumbList" style="list-style: none; display: flex; padding: 10px 20px; background: rgba(0,0,0,0.05); margin: 0;">
-        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem" style="display: flex; align-items: center;">
-          <a itemprop="item" href="https://roadtochina.ma/" style="color: #dd2128; text-decoration: none; margin-right: 5px;">
+      <ol itemscope itemtype="https://schema.org/BreadcrumbList"
+        style="list-style: none; display: flex; padding: 10px 20px; background: rgba(0,0,0,0.05); margin: 0;">
+        <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"
+          style="display: flex; align-items: center;">
+          <a itemprop="item" href="https://roadtochina.ma/"
+            style="color: #dd2128; text-decoration: none; margin-right: 5px;">
             <span itemprop="name">الرئيسية</span>
           </a>
           <meta itemprop="position" content="1" />
@@ -299,42 +304,42 @@
     </nav>
 
     <!-- end header section -->
-    <!-- Hero Section - Static Clean Design -->
-    <section class="hero-section" id="index" dir="rtl">
-      <div class="hero-background">
-        <div class="hero-overlay"></div>
-      </div>
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-badge-top">
-            <i class="fas fa-star"></i>
-            <span>شريكك الموثوق للسفر إلى الصين</span>
-          </div>
-          <h1 class="hero-title">
-            رود تو تشاينا
-          </h1>
-          <p class="hero-subtitle">
-            طريقك السريع إلى الصين
-          </p>
-          <p class="hero-description">
-            شركة متخصصة في تسهيل السفر والدراسة والأعمال إلى الصين. نقدم لك حلولاً متكاملة من التأشيرات والدعوات إلى الترجمة والمرافقة الشخصية.
-          </p>
-          <div class="hero-buttons">
-            <a href="#service" class="hero-btn primary">
-              <i class="fas fa-compass"></i>
-              استكشف خدماتنا
-            </a>
-            <a href="#contact" class="hero-btn secondary">
-              <i class="fas fa-paper-plane"></i>
-              تواصل معنا
-            </a>
-          </div>
+    <!-- Hero Section - Modern Clean Design -->
+    <section class="hero-modern" id="index" dir="rtl">
+      <div class="hero-modern-content">
+        <h1 class="hero-modern-headline">
+          رود تو تشاينا، <span class="highlight-word"><span class="highlight-text">بكل سهولة</span><svg
+              class="highlight-svg" viewBox="0 0 200 12" fill="none">
+              <path d="M2 8C50 2 150 2 198 8" stroke="#FFD700" stroke-width="6" stroke-linecap="round"></path>
+            </svg></span>
+        </h1>
+        <p class="hero-modern-subtitle"
+          style="color: #dd2128; font-weight: 600; font-size: 1.5rem; margin-bottom: 20px;">
+          طريقك السريع إلى الصين
+        </p>
+        <p class="hero-modern-description"
+          style="color: #555; font-size: 1.1rem; line-height: 1.8; max-width: 600px; margin: 0 auto 30px auto;">
+          شركة متخصصة في تسهيل السفر والدراسة والأعمال إلى الصين. نقدم حلولاً شاملة من التأشيرات والدعوات إلى الترجمة
+          والمرافقة الشخصية.
+        </p>
+        <div class="hero-buttons" style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+          <a href="#service" class="btn-explore"
+            style="background: #dd2128; color: white; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 15px rgba(221, 33, 40, 0.3);">
+            <i class="fas fa-compass"></i>
+            اكتشف خدماتنا
+          </a>
+          <a href="#contact" class="btn-contact"
+            style="background: white; color: #333; padding: 14px 32px; border-radius: 30px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; border: 2px solid #ddd;">
+            <i class="fas fa-paper-plane"></i>
+            تواصل معنا
+          </a>
         </div>
-      </div>
-      <div class="hero-scroll-indicator">
-        <a href="#service">
-          <i class="fas fa-chevron-down"></i>
-        </a>
+        <div class="scroll-indicator" style="margin-top: 50px; text-align: center;">
+          <a href="#service" class="scroll-bounce"
+            style="display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; border: 2px solid rgba(221, 33, 40, 0.2); color: #dd2128; text-decoration: none;">
+            <i class="fas fa-chevron-down"></i>
+          </a>
+        </div>
       </div>
     </section>
     <!-- end hero section -->
@@ -342,849 +347,860 @@
 
   <!-- service section -->
   <main id="main-content">
-  <section class="service_section layout_padding" id="service">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2
-          style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.2rem;">
-          خدماتنا
-        </h2>
-      </div>
-      <div class="row">
-        <div class="col-md-4">
-          <div class="box"
-            style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
-            <div class="img-box" style="flex-shrink: 0; order: 1;">
-              <img src="images/s3.png" alt="تأشيرة سياحية" style="width: 60px; height: 60px; object-fit: contain;"
-                loading="lazy">
-            </div>
-            <div class="detail-box" style="flex: 1; order: 2;">
-              <h6
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
-                السياحة في الصين</h6>
-              <p
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
-                استكشف جمال الصين من خلال برامجنا السياحية المتكاملة التي تشمل الدعوات الرسمية،
-                حجوزات الفنادق، والجولات الثقافية برفقة مرشدين محترفين — لتستمتع
-                بسحر الصين بكل راحة وأمان.
-              </p>
-              <a href=""
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
-                المزيد</a>
-            </div>
-          </div>
+    <section class="service_section layout_padding" id="service">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2
+            style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.2rem;">
+            خدماتنا
+          </h2>
         </div>
-
-        <div class="col-md-4">
-          <div class="box"
-            style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
-            <div class="img-box" style="flex-shrink: 0; order: 1;">
-              <img src="images/s4.png" alt="تأشيرة طلابية" style="width: 60px; height: 60px; object-fit: contain;"
-                loading="lazy">
-            </div>
-            <div class="detail-box" style="flex: 1; order: 2;">
-              <h6
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
-                الدراسة في الصين</h6>
-              <p
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
-                نساعدك في تحقيق حلمك الدراسي في الصين من خلال تسهيل إجراءات القبول،
-                تجهيز الوثائق، وتوفير الدعوة الجامعية الرسمية.
-                فريقنا المتخصص يرافقك خطوة بخطوة حتى تبدأ رحلتك الأكاديمية بثقة واطمئنان.
-              </p>
-              <a href=""
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
-                المزيد</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-4">
-          <div class="box"
-            style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
-            <div class="img-box" style="flex-shrink: 0; order: 1;">
-              <img src="images/s2.png" alt="الأعمال في الصين" style="width: 60px; height: 60px; object-fit: contain;"
-                loading="lazy">
-            </div>
-            <div class="detail-box" style="flex: 1; order: 2;">
-              <h6
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
-                الأعمال في الصين</h6>
-              <p
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
-                استكشف فرص الأعمال في الصين من خلال خدماتنا المتكاملة التي تشمل إعداد
-                اجتماعات تجارية، ترجمة المستندات، المرافقة في المعاملات، واستشارات
-                سوق الصين. ندعمك لتحقيق النجاح في السوق الصيني.
-              </p>
-              <a href=""
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
-                المزيد</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- end service section -->
-
-  <!-- about section -->
-
-  <section class="about_section layout_padding" id="about">
-    <div class="container">
-      <div class="row align-items-center">
-        <!-- Text Content -->
-        <div class="col-lg-6" style="direction: rtl; text-align: right; padding: 40px;">
-          <div class="detail-box">
-            <div class="heading_container heading_center" style="text-align: center;">
-              <h2
-                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; text-align: center;">
-                من نحن؟</h2>
-            </div>
-            <p
-              style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.8; color: #4a4a4a; margin-bottom: 30px;">
-              <strong style="color: #dd2128;">رود تو تشاينا</strong> هي شريكك الموثوق للسفر إلى الصين. نحن متخصصون في
-              تسهيل الرحلات الدراسية، السياحية، والتجارية مع خدمات شاملة تبدأ من استخراج التأشيرات وتنتهي بالمرافقة
-              الكاملة في الصين.
-            </p>
-
-            <!-- Stats -->
-            <div class="about-stats" style="margin-top: 40px;">
-              <div class="row">
-                <div class="col-6 mb-3">
-                  <div class="stat-box"
-                    style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
-                    <h3
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
-                      50+</h3>
-                    <p
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
-                      عميل سعيد</p>
-                  </div>
-                </div>
-                <div class="col-6 mb-3">
-                  <div class="stat-box"
-                    style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
-                    <h3
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
-                      2+</h3>
-                    <p
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
-                      سنوات خبرة</p>
-                  </div>
-                </div>
-                <div class="col-6">
-                  <div class="stat-box"
-                    style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
-                    <h3
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
-                      15+</h3>
-                    <p
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
-                      تأشيرة ناجحة</p>
-                  </div>
-                </div>
-                <div class="col-6">
-                  <div class="stat-box"
-                    style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
-                    <h3
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
-                      24/7</h3>
-                    <p
-                      style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
-                      دعم مستمر</p>
-                  </div>
-                </div>
+        <div class="row">
+          <div class="col-md-4">
+            <div class="box"
+              style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
+              <div class="img-box" style="flex-shrink: 0; order: 1;">
+                <img src="images/s3.png" alt="تأشيرة سياحية" style="width: 60px; height: 60px; object-fit: contain;"
+                  loading="lazy">
               </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Image -->
-        <div class="col-lg-6">
-          <div class="img_container">
-            <div class="img-box"
-              style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
-              <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=600&fit=crop"
-                alt="طلاب دوليون - خدمات السفر والدراسة"
-                style="width: 100%; border-radius: 20px; object-fit: cover; height: 500px;" loading="lazy" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end about section -->
-
-  <!-- country section -->
-
-  <section class="country_section layout_padding" id="countries" style="direction: rtl;">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2 style="font-family: 'Tajawal', sans-serif;">
-          وجهتنا الرئيسية
-        </h2>
-      </div>
-
-      <div class="row align-items-center" style="margin-top: 50px;">
-        <div class="col-md-6">
-          <div class="img_container">
-            <div class="img-box"
-              style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
-              <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&h=600&fit=crop"
-                alt="الصين - سور الصين العظيم"
-                style="width: 100%; border-radius: 20px; object-fit: cover; height: 500px;" loading="lazy">
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6" style="text-align: right; padding: 40px;">
-          <h3
-            style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.5rem; color: #dd2128; margin-bottom: 20px;">
-            الصين
-          </h3>
-          <p
-            style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; font-size: 18px; line-height: 1.8; margin-bottom: 25px; font-weight: 500;">
-            نحن متخصصون في تسهيل سفرك إلى الصين، سواء كنت تخطط للدراسة في أفضل الجامعات الصينية، أو السياحة لاستكشاف
-            الحضارة العريقة، أو حضور المعارض التجارية الكبرى.
-          </p>
-          <div class="country-features" style="margin-top: 30px;">
-            <div class="feature-item"
-              style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; margin-bottom: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
-              onclick="openVideoModal(); return false;">
-              <div
-                style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <span style="font-size: 24px;">🎓</span>
-              </div>
-              <div style="text-align: right; flex: 1;">
+              <div class="detail-box" style="flex: 1; order: 2;">
                 <h6
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
-                  الدراسة في الصين</h6>
-                <p
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
-                  القبول الجامعي وتأشيرة الطالب</p>
-              </div>
-            </div>
-            <div class="feature-item"
-              style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; margin-bottom: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
-              onclick="openVideoModal(); return false;">
-              <div
-                style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <span style="font-size: 24px;">✈️</span>
-              </div>
-              <div style="text-align: right; flex: 1;">
-                <h6
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
                   السياحة في الصين</h6>
                 <p
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
-                  برامج سياحية منظمة بالكامل</p>
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
+                  استكشف جمال الصين من خلال برامجنا السياحية المتكاملة التي تشمل الدعوات الرسمية،
+                  حجوزات الفنادق، والجولات الثقافية برفقة مرشدين محترفين — لتستمتع
+                  بسحر الصين بكل راحة وأمان.
+                </p>
+                <a href=""
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
+                  المزيد</a>
               </div>
             </div>
-            <div class="feature-item"
-              style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
-              onclick="openVideoModal(); return false;">
-              <div
-                style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <span style="font-size: 24px;">💼</span>
+          </div>
+
+          <div class="col-md-4">
+            <div class="box"
+              style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
+              <div class="img-box" style="flex-shrink: 0; order: 1;">
+                <img src="images/s4.png" alt="تأشيرة طلابية" style="width: 60px; height: 60px; object-fit: contain;"
+                  loading="lazy">
               </div>
-              <div style="text-align: right; flex: 1;">
+              <div class="detail-box" style="flex: 1; order: 2;">
                 <h6
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
+                  الدراسة في الصين</h6>
+                <p
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
+                  نساعدك في تحقيق حلمك الدراسي في الصين من خلال تسهيل إجراءات القبول،
+                  تجهيز الوثائق، وتوفير الدعوة الجامعية الرسمية.
+                  فريقنا المتخصص يرافقك خطوة بخطوة حتى تبدأ رحلتك الأكاديمية بثقة واطمئنان.
+                </p>
+                <a href=""
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
+                  المزيد</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="box"
+              style="display: flex; align-items: flex-start; gap: 20px; padding: 30px; background: white; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); direction: rtl; text-align: right;">
+              <div class="img-box" style="flex-shrink: 0; order: 1;">
+                <img src="images/s2.png" alt="الأعمال في الصين" style="width: 60px; height: 60px; object-fit: contain;"
+                  loading="lazy">
+              </div>
+              <div class="detail-box" style="flex: 1; order: 2;">
+                <h6
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 20px; color: #1a1a1a; margin: 0 0 15px 0;">
                   الأعمال في الصين</h6>
                 <p
-                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
-                  معارض كانتون وشنغهاي</p>
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 16px; line-height: 1.8; color: #555; margin-bottom: 20px;">
+                  استكشف فرص الأعمال في الصين من خلال خدماتنا المتكاملة التي تشمل إعداد
+                  اجتماعات تجارية، ترجمة المستندات، المرافقة في المعاملات، واستشارات
+                  سوق الصين. ندعمك لتحقيق النجاح في السوق الصيني.
+                </p>
+                <a href=""
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #dd2128; font-weight: 600; text-decoration: none;">اقرأ
+                  المزيد</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- end service section -->
+
+    <!-- about section -->
+
+    <section class="about_section layout_padding" id="about">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- Text Content -->
+          <div class="col-lg-6" style="direction: rtl; text-align: right; padding: 40px;">
+            <div class="detail-box">
+              <div class="heading_container heading_center" style="text-align: center;">
+                <h2
+                  style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; text-align: center;">
+                  من نحن؟</h2>
+              </div>
+              <p
+                style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 17px; line-height: 1.8; color: #4a4a4a; margin-bottom: 30px;">
+                <strong style="color: #dd2128;">رود تو تشاينا</strong> هي شريكك الموثوق للسفر إلى الصين. نحن متخصصون في
+                تسهيل الرحلات الدراسية، السياحية، والتجارية مع خدمات شاملة تبدأ من استخراج التأشيرات وتنتهي بالمرافقة
+                الكاملة في الصين.
+              </p>
+
+              <!-- Stats -->
+              <div class="about-stats" style="margin-top: 40px;">
+                <div class="row">
+                  <div class="col-6 mb-3">
+                    <div class="stat-box"
+                      style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
+                      <h3
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
+                        50+</h3>
+                      <p
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
+                        عميل سعيد</p>
+                    </div>
+                  </div>
+                  <div class="col-6 mb-3">
+                    <div class="stat-box"
+                      style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
+                      <h3
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
+                        2+</h3>
+                      <p
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
+                        سنوات خبرة</p>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="stat-box"
+                      style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
+                      <h3
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
+                        15+</h3>
+                      <p
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
+                        تأشيرة ناجحة</p>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="stat-box"
+                      style="text-align: center; padding: 20px; background: rgba(221, 33, 40, 0.05); border-radius: 15px;">
+                      <h3
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-size: 2.5rem; font-weight: 600; color: #dd2128; margin: 0;">
+                        24/7</h3>
+                      <p
+                        style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; margin: 5px 0 0 0; font-size: 15px; font-weight: 600;">
+                        دعم مستمر</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="col-lg-6">
+            <div class="img_container">
+              <div class="img-box"
+                style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=600&fit=crop"
+                  alt="طلاب دوليون - خدمات السفر والدراسة"
+                  style="width: 100%; border-radius: 20px; object-fit: cover; height: 500px;" loading="lazy" />
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- end about section -->
 
-  <!-- end country section -->
+    <!-- country section -->
 
-  <!-- China Dream Podcast section -->
-  <section class="podcast_section layout_padding" id="podcast" style="direction: rtl; background: #f8f9fa;">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2 style="font-family: 'Tajawal', sans-serif;">
-          🎙️ بودكاست الحلم الصيني
-        </h2>
-        <p style="font-size: 18px; color: #666; line-height: 1.6; max-width: 800px; margin: 0 auto;">
-          من إنتاج RoadToChina.ma، هذا البودكاست يقدم لكم قصص وتجارب حقيقية للمغاربة الذين اختاروا الصين كوجهة للدراسة،
-          العمل، أو الزيارة. 🇲🇦🇨🇳
-        </p>
-      </div>
-
-      <div class="row align-items-center" style="margin-top: 50px;">
-        <!-- Right side - YouTube video (first for RTL) -->
-        <div class="col-md-6">
-          <div class="podcast-video"
-            style="position: relative; border-radius: 15px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
-            <div class="video-wrapper" style="position: relative; padding-bottom: 56.25%; height: 0;">
-              <iframe width="560" height="315" src="https://www.youtube.com/embed/bJJf12gpdWc?si=Epx3kMARVJ-V70au"
-                title="YouTube video player" frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-          </div>
-
-          <div class="video-info" style="margin-top: 20px; text-align: center;">
-            <h4 style="color: #333; margin-bottom: 10px;">الحلقة 1: أيوب - التفوق في علوم الحاسوب بالصين</h4>
-            <p style="color: #666; font-size: 14px;">أيوب طالب مغربي متفوّق كيقرا علوم الحاسوب فوحدة من أرقى الجامعات
-              فالصين بمنحة كلية طوال مدة الدراسة</p>
-          </div>
+    <section class="country_section layout_padding" id="countries" style="direction: rtl;">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2 style="font-family: 'Tajawal', sans-serif;">
+            وجهتنا الرئيسية
+          </h2>
         </div>
 
-        <!-- Left side - Text content -->
-        <div class="col-md-6">
-          <div class="podcast-content">
-            <h3 style="color: #333; margin-bottom: 20px; font-size: 24px; font-weight: 700; text-align: right;">بناء
-              الجسور الثقافية</h3>
-            <p style="color: #666; font-size: 16px; line-height: 1.8; margin-bottom: 20px; text-align: right;">
-              نستضيف في كل حلقة مجموعة من الشخصيات الملهمة مثل الطلاب، رواد الأعمال، الفنانين، والمبدعين الذين اتخذوا من
-              الصين موطنًا لتحقيق أحلامهم وبناء مستقبلهم.
+        <div class="row align-items-center" style="margin-top: 50px;">
+          <div class="col-md-6">
+            <div class="img_container">
+              <div class="img-box"
+                style="position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,0.15);">
+                <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&h=600&fit=crop"
+                  alt="الصين - سور الصين العظيم"
+                  style="width: 100%; border-radius: 20px; object-fit: cover; height: 500px;" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6" style="text-align: right; padding: 40px;">
+            <h3
+              style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 800; font-size: 2.5rem; color: #dd2128; margin-bottom: 20px;">
+              الصين
+            </h3>
+            <p
+              style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #333; font-size: 18px; line-height: 1.8; margin-bottom: 25px; font-weight: 500;">
+              نحن متخصصون في تسهيل سفرك إلى الصين، سواء كنت تخطط للدراسة في أفضل الجامعات الصينية، أو السياحة لاستكشاف
+              الحضارة العريقة، أو حضور المعارض التجارية الكبرى.
             </p>
-            <p style="color: #666; font-size: 16px; line-height: 1.8; margin-bottom: 25px; text-align: right;">
-              هدفنا هو بناء جسر ثقافي بين المغرب والصين، ونقل تجارب حية تُبرز الفرص العظيمة التي يمكن أن تقدمها الصين في
-              مجالات التعليم، الأعمال، والثقافة.
-            </p>
-
-            <div class="features-list" style="margin-bottom: 30px;">
+            <div class="country-features" style="margin-top: 30px;">
               <div class="feature-item"
-                style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
-                <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">دليل وإلهام لرحلتك إلى
-                  الصين</span>
-                <span style="color: #dd2128; font-size: 24px;">💡</span>
+                style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; margin-bottom: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
+                onclick="openVideoModal(); return false;">
+                <div
+                  style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <span style="font-size: 24px;">🎓</span>
+                </div>
+                <div style="text-align: right; flex: 1;">
+                  <h6
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
+                    الدراسة في الصين</h6>
+                  <p
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
+                    القبول الجامعي وتأشيرة الطالب</p>
+                </div>
               </div>
               <div class="feature-item"
-                style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
-                <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">قصص النجاح والتحديات
-                  والتحولات</span>
-                <span style="color: #dd2128; font-size: 24px;">📍</span>
+                style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; margin-bottom: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
+                onclick="openVideoModal(); return false;">
+                <div
+                  style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <span style="font-size: 24px;">✈️</span>
+                </div>
+                <div style="text-align: right; flex: 1;">
+                  <h6
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
+                    السياحة في الصين</h6>
+                  <p
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
+                    برامج سياحية منظمة بالكامل</p>
+                </div>
               </div>
               <div class="feature-item"
-                style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
-                <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">الفرص التعليمية في
-                  الصين</span>
-                <span style="color: #dd2128; font-size: 24px;">🎓</span>
+                style="display: flex; align-items: center; gap: 15px; cursor: pointer; padding: 15px; background: rgba(221, 33, 40, 0.05); border-radius: 12px; border: 1px solid rgba(221, 33, 40, 0.1);"
+                onclick="openVideoModal(); return false;">
+                <div
+                  style="width: 50px; height: 50px; ; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                  <span style="font-size: 24px;">💼</span>
+                </div>
+                <div style="text-align: right; flex: 1;">
+                  <h6
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; font-weight: 700; color: #1a1a1a; margin: 0; font-size: 16px;">
+                    الأعمال في الصين</h6>
+                  <p
+                    style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif; color: #666; font-size: 14px; margin: 0;">
+                    معارض كانتون وشنغهاي</p>
+                </div>
               </div>
-              <div class="feature-item"
-                style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
-                <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">رؤى الأعمال
-                  والوظائف</span>
-                <span style="color: #dd2128; font-size: 24px;">💼</span>
-              </div>
-            </div>
-
-            <div class="podcast-buttons">
-              <a href="#" onclick="openVideoModal(); return false;" class="btn btn-primary"
-                style="background: #dd2128; color: white; padding: 12px 30px; border-radius: 50px; text-decoration: none; font-weight: 600; margin-left: 15px; display: inline-block;">
-                <i class="fas fa-play-circle" style="margin-left: 8px;"></i>
-                استمع الآن
-              </a>
-              <a href="https://www.youtube.com/@roadtochina" target="_blank" class="btn btn-outline-primary"
-                style="color: #dd2128; border: 2px solid #dd2128; padding: 10px 28px; border-radius: 50px; text-decoration: none; font-weight: 600; display: inline-block;">
-                <i class="fab fa-youtube" style="margin-left: 8px;"></i>
-                اشترك
-              </a>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- end China Dream Podcast section -->
 
-  <section class="contact_section layout_padding" id="contact" style="direction: rtl; text-align: right;">
-    <div class="contact_bg_box">
-      <img  alt="اتصل بنا" loading="lazy">
-    </div>
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2 style="font-family: 'Tajawal', sans-serif;">تواصل معنا</h2>
-      </div>
+    <!-- end country section -->
 
-      <div class="row justify-content-center">
-        <div class="col-md-9">
-          <div class="form_container">
-            <form id="contact-form">
-              <!-- Hidden field for current time -->
-              <input type="hidden" name="time" value="" id="currentTime">
+    <!-- China Dream Podcast section -->
+    <section class="podcast_section layout_padding" id="podcast" style="direction: rtl; background: #f8f9fa;">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2 style="font-family: 'Tajawal', sans-serif;">
+            🎙️ بودكاست الحلم الصيني
+          </h2>
+          <p style="font-size: 18px; color: #666; line-height: 1.6; max-width: 800px; margin: 0 auto;">
+            من إنتاج RoadToChina.ma، هذا البودكاست يقدم لكم قصص وتجارب حقيقية للمغاربة الذين اختاروا الصين كوجهة
+            للدراسة،
+            العمل، أو الزيارة. 🇲🇦🇨🇳
+          </p>
+        </div>
 
-              <!-- First Name and Last Name -->
-              <div class="form-row">
-                <div class="form-group col-md-6">
-                  <input type="text" class="form-control" name="first_name" placeholder="الاسم الأول" required>
+        <div class="row align-items-center" style="margin-top: 50px;">
+          <!-- Right side - YouTube video (first for RTL) -->
+          <div class="col-md-6">
+            <div class="podcast-video"
+              style="position: relative; border-radius: 15px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.1);">
+              <div class="video-wrapper" style="position: relative; padding-bottom: 56.25%; height: 0;">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/bJJf12gpdWc?si=Epx3kMARVJ-V70au"
+                  title="YouTube video player" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+
+            <div class="video-info" style="margin-top: 20px; text-align: center;">
+              <h4 style="color: #333; margin-bottom: 10px;">الحلقة 1: أيوب - التفوق في علوم الحاسوب بالصين</h4>
+              <p style="color: #666; font-size: 14px;">أيوب طالب مغربي متفوّق كيقرا علوم الحاسوب فوحدة من أرقى الجامعات
+                فالصين بمنحة كلية طوال مدة الدراسة</p>
+            </div>
+          </div>
+
+          <!-- Left side - Text content -->
+          <div class="col-md-6">
+            <div class="podcast-content">
+              <h3 style="color: #333; margin-bottom: 20px; font-size: 24px; font-weight: 700; text-align: right;">بناء
+                الجسور الثقافية</h3>
+              <p style="color: #666; font-size: 16px; line-height: 1.8; margin-bottom: 20px; text-align: right;">
+                نستضيف في كل حلقة مجموعة من الشخصيات الملهمة مثل الطلاب، رواد الأعمال، الفنانين، والمبدعين الذين اتخذوا
+                من
+                الصين موطنًا لتحقيق أحلامهم وبناء مستقبلهم.
+              </p>
+              <p style="color: #666; font-size: 16px; line-height: 1.8; margin-bottom: 25px; text-align: right;">
+                هدفنا هو بناء جسر ثقافي بين المغرب والصين، ونقل تجارب حية تُبرز الفرص العظيمة التي يمكن أن تقدمها الصين
+                في
+                مجالات التعليم، الأعمال، والثقافة.
+              </p>
+
+              <div class="features-list" style="margin-bottom: 30px;">
+                <div class="feature-item"
+                  style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
+                  <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">دليل وإلهام لرحلتك
+                    إلى
+                    الصين</span>
+                  <span style="color: #dd2128; font-size: 24px;">💡</span>
                 </div>
-                <div class="form-group col-md-6">
-                  <input type="text" class="form-control" name="last_name" placeholder="اسم العائلة" required>
+                <div class="feature-item"
+                  style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
+                  <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">قصص النجاح والتحديات
+                    والتحولات</span>
+                  <span style="color: #dd2128; font-size: 24px;">📍</span>
+                </div>
+                <div class="feature-item"
+                  style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
+                  <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">الفرص التعليمية في
+                    الصين</span>
+                  <span style="color: #dd2128; font-size: 24px;">🎓</span>
+                </div>
+                <div class="feature-item"
+                  style="display: flex; align-items: center; margin-bottom: 20px; padding: 15px; background: rgba(221, 33, 40, 0.03); border-radius: 12px; transition: all 0.3s ease; justify-content: flex-end;">
+                  <span style="color: #333; font-size: 15px; font-weight: 500; margin-left: 15px;">رؤى الأعمال
+                    والوظائف</span>
+                  <span style="color: #dd2128; font-size: 24px;">💼</span>
                 </div>
               </div>
 
-              <!-- Service Selection -->
-              <div class="form-group">
-                <label for="service-ar" style="display: block; margin-bottom: 5px; font-weight: 600;">اختر الخدمة</label>
-                <select class="form-control" id="service-ar" name="service" aria-describedby="service-help" required>
-                  <option value="" disabled selected>اختر الخدمة *</option>
-                  <option value="tourism">السياحة في الصين</option>
-                  <option value="study">الدراسة في الصين</option>
-                  <option value="business">الأعمال في الصين</option>
-                </select>
+              <div class="podcast-buttons">
+                <a href="#" onclick="openVideoModal(); return false;" class="btn btn-primary"
+                  style="background: #dd2128; color: white; padding: 12px 30px; border-radius: 50px; text-decoration: none; font-weight: 600; margin-left: 15px; display: inline-block;">
+                  <i class="fas fa-play-circle" style="margin-left: 8px;"></i>
+                  استمع الآن
+                </a>
+                <a href="https://www.youtube.com/@roadtochina" target="_blank" class="btn btn-outline-primary"
+                  style="color: #dd2128; border: 2px solid #dd2128; padding: 10px 28px; border-radius: 50px; text-decoration: none; font-weight: 600; display: inline-block;">
+                  <i class="fab fa-youtube" style="margin-left: 8px;"></i>
+                  اشترك
+                </a>
               </div>
-
-              <!-- Email and Phone -->
-              <div class="form-row">
-                <div class="form-group col-md-6">
-                  <label for="email-ar" style="display: block; margin-bottom: 5px; font-weight: 600;">البريد الإلكتروني</label>
-                  <input type="email" class="form-control" id="email-ar" name="email" placeholder="البريد الإلكتروني" aria-describedby="email-help" required>
-                </div>
-                <div class="form-group col-md-6">
-                  <label for="phoneNumber" style="display: block; margin-bottom: 5px; font-weight: 600;">رقم الهاتف</label>
-                  <input type="tel" class="form-control" name="phone" id="phoneNumber"
-                    placeholder="مثال: +212 6 12 34 56 78" dir="ltr" style="text-align: left;" aria-describedby="phone-help" required>
-                </div>
-              </div>
-
-              <!-- Message -->
-              <div class="form-group">
-                <textarea class="form-control message-box" name="message" rows="5" placeholder="رسالتك"
-                  required></textarea>
-              </div>
-
-              <!-- Submit Button -->
-              <div class="btn-box">
-                <button type="submit">إرسال</button>
-              </div>
-            </form>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- partners section -->
-  <section class="partners_section layout_padding" id="partners">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h2>
-          شركاؤنا
-        </h2>
+    <!-- end China Dream Podcast section -->
+
+    <section class="contact_section layout_padding" id="contact" style="direction: rtl; text-align: right;">
+      <div class="contact_bg_box">
+        <img alt="اتصل بنا" loading="lazy">
+      </div>
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2 style="font-family: 'Tajawal', sans-serif;">تواصل معنا</h2>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-9">
+            <div class="form_container">
+              <form id="contact-form">
+                <!-- Hidden field for current time -->
+                <input type="hidden" name="time" value="" id="currentTime">
+
+                <!-- First Name and Last Name -->
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <input type="text" class="form-control" name="first_name" placeholder="الاسم الأول" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <input type="text" class="form-control" name="last_name" placeholder="اسم العائلة" required>
+                  </div>
+                </div>
+
+                <!-- Service Selection -->
+                <div class="form-group">
+                  <label for="service-ar" style="display: block; margin-bottom: 5px; font-weight: 600;">اختر
+                    الخدمة</label>
+                  <select class="form-control" id="service-ar" name="service" aria-describedby="service-help" required>
+                    <option value="" disabled selected>اختر الخدمة *</option>
+                    <option value="tourism">السياحة في الصين</option>
+                    <option value="study">الدراسة في الصين</option>
+                    <option value="business">الأعمال في الصين</option>
+                  </select>
+                </div>
+
+                <!-- Email and Phone -->
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="email-ar" style="display: block; margin-bottom: 5px; font-weight: 600;">البريد
+                      الإلكتروني</label>
+                    <input type="email" class="form-control" id="email-ar" name="email" placeholder="البريد الإلكتروني"
+                      aria-describedby="email-help" required>
+                  </div>
+                  <div class="form-group col-md-6">
+                    <label for="phoneNumber" style="display: block; margin-bottom: 5px; font-weight: 600;">رقم
+                      الهاتف</label>
+                    <input type="tel" class="form-control" name="phone" id="phoneNumber"
+                      placeholder="مثال: +212 6 12 34 56 78" dir="ltr" style="text-align: left;"
+                      aria-describedby="phone-help" required>
+                  </div>
+                </div>
+
+                <!-- Message -->
+                <div class="form-group">
+                  <textarea class="form-control message-box" name="message" rows="5" placeholder="رسالتك"
+                    required></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="btn-box">
+                  <button type="submit">إرسال</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- partners section -->
+    <section class="partners_section layout_padding" id="partners">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h2>
+            شركاؤنا
+          </h2>
+          <p>
+            نتعاون مع الجامعات المرموقة في جميع أنحاء الصين لتزويدك بأفضل الفرص التعليمية
+          </p>
+        </div>
+
+        <div class="partners-slider">
+          <div class="partners-track">
+            <!-- First set of universities -->
+            <div class="partner-item">
+              <img src="logos/fudan.png" alt="جامعة فودان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=فد'">
+              <h5>جامعة فودان</h5>
+              <p>شنغهاي</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/zhejiang.png" alt="جامعة تشجيانغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تش'">
+              <h5>جامعة تشجيانغ</h5>
+              <p>هانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/nanjing.png" alt="جامعة نانجينغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=نج'">
+              <h5>جامعة نانجينغ</h5>
+              <p>نانجينغ</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/wuhan.png" alt="جامعة ووهان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=وه'">
+              <h5>جامعة ووهان</h5>
+              <p>ووهان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/sun-yat-sen.png" alt="جامعة صن يات صن" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=صص'">
+              <h5>جامعة صن يات صن</h5>
+              <p>غوانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/harbin.png" alt="معهد هاربين للتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هت'">
+              <h5>معهد هاربين للتكنولوجيا</h5>
+              <p>هاربين</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/xian-jiaotong.png" alt="جامعة شيان جياوتونغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شج'">
+              <h5>جامعة شيان جياوتونغ</h5>
+              <p>شيان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/npu.png" alt="جامعة شمال غرب الغوية التقنية" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شغ'">
+              <h5>جامعة شمال غرب الغوية التقنية</h5>
+              <p>شيان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/tongji.png" alt="جامعة تونغجي" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تج'">
+              <h5>جامعة تونغجي</h5>
+              <p>شنغهاي</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/hust.png" alt="جامعة هواتشونغ للعلوم والتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هس'">
+              <h5>جامعة هواتشونغ للعلوم والتكنولوجيا</h5>
+              <p>ووهان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/beijing-normal.png" alt="جامعة بكين العادية" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=بب'">
+              <h5>جامعة بكين العادية</h5>
+              <p>بكين</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/sichuan.png" alt="جامعة سيتشوان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=ست'">
+              <h5>جامعة سيتشوان</h5>
+              <p>تشنغدو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/SU.png" alt="جامعة جنوب شرق" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=جش'">
+              <h5>جامعة جنوب شرق</h5>
+              <p>نانجينغ</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/GUT.png" alt="جامعة غوانغدونغ للتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=غت'">
+              <h5>جامعة غوانغدونغ للتكنولوجيا</h5>
+              <p>غوانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/ecust.png" alt="جامعة شرق الصين للعلوم والتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شص'">
+              <h5>جامعة شرق الصين للعلوم والتكنولوجيا</h5>
+              <p>شنغهاي</p>
+            </div>
+
+            <!-- Duplicate set for seamless loop -->
+            <div class="partner-item">
+              <img src="logos/fudan.png" alt="جامعة فودان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=فد'">
+              <h5>جامعة فودان</h5>
+              <p>شنغهاي</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/zhejiang.png" alt="جامعة تشجيانغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تش'">
+              <h5>جامعة تشجيانغ</h5>
+              <p>هانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/nanjing.png" alt="جامعة نانجينغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=نج'">
+              <h5>جامعة نانجينغ</h5>
+              <p>نانجينغ</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/wuhan.png" alt="جامعة ووهان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=وه'">
+              <h5>جامعة ووهان</h5>
+              <p>ووهان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/sun-yat-sen.png" alt="جامعة صن يات صن" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=صص'">
+              <h5>جامعة صن يات صن</h5>
+              <p>غوانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/harbin.png" alt="معهد هاربين للتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هت'">
+              <h5>معهد هاربين للتكنولوجيا</h5>
+              <p>هاربين</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/xian-jiaotong.png" alt="جامعة شيان جياوتونغ" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شج'">
+              <h5>جامعة شيان جياوتونغ</h5>
+              <p>شيان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/npu.png" alt="جامعة شمال غرب الغوية التقنية" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شغ'">
+              <h5>جامعة شمال غرب الغوية التقنية</h5>
+              <p>شيان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/tongji.png" alt="جامعة تونغجي" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تج'">
+              <h5>جامعة تونغجي</h5>
+              <p>شنغهاي</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/hust.png" alt="جامعة هواتشونغ للعلوم والتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هس'">
+              <h5>جامعة هواتشونغ للعلوم والتكنولوجيا</h5>
+              <p>ووهان</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/beijing-normal.png" alt="جامعة بكين العادية" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=بب'">
+              <h5>جامعة بكين العادية</h5>
+              <p>بكين</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/sichuan.png" alt="جامعة سيتشوان" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=ست'">
+              <h5>جامعة سيتشوان</h5>
+              <p>تشنغدو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/SU.png" alt="جامعة جنوب شرق" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=جش'">
+              <h5>جامعة جنوب شرق</h5>
+              <p>نانجينغ</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/GUT.png" alt="جامعة غوانغدونغ للتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=غت'">
+              <h5>جامعة غوانغدونغ للتكنولوجيا</h5>
+              <p>غوانغتشو</p>
+            </div>
+
+            <div class="partner-item">
+              <img src="logos/ecust.png" alt="جامعة شرق الصين للعلوم والتكنولوجيا" loading="lazy"
+                onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شص'">
+              <h5>جامعة شرق الصين للعلوم والتكنولوجيا</h5>
+              <p>شنغهاي</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- end partners section -->
+
+    <!-- info section -->
+    <section class="info_section layout_padding2">
+      <div class="container">
+        <div class="heading_container heading_center">
+          <h1
+            style="color: white; font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: fadeInUp 0.8s ease; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;">
+            انضم إلى R2C
+          </h1>
+          <h2
+            style="color: white; font-size: 2.5rem; font-weight: 600; margin-bottom: 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: fadeInUp 0.8s ease 0.2s both; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;">
+            لنحقق معاً حلمك الصيني
+          </h2>
+        </div>
+        <div class="row">
+          <div class="col-md-3">
+            <div class="info_logo">
+              <a class="navbar-brand" href="index.html">
+                <span>R2C</span>
+              </a>
+              <p>
+                طريقك السريع إلى الصين
+              </p>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="info_links">
+              <h5>روابط مفيدة</h5>
+              <ul>
+                <li><a href="#index">الرئيسية</a></li>
+                <li><a href="#service">خدماتنا</a></li>
+                <li><a href="#about">من نحن</a></li>
+                <li><a href="#countries">الدول</a></li>
+                <li><a href="#contact">اتصل بنا</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="info_contact">
+              <h5>تواصل معنا</h5>
+              <a href="tel:+212628769364">
+                <i class="fas fa-phone" aria-hidden="true"></i>
+                <span dir="ltr">+212 628 769 364</span>
+              </a>
+              <a href="mailto:Contact@RoadtoChina.ma">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
+                <span>Contact@RoadtoChina.ma</span>
+              </a>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="info_form">
+              <h5>تابعنا</h5>
+              <div class="social_box">
+                <a href="https://www.facebook.com/share/17xEhgDxRz/?mibextid=wwXIfr" target="_blank">
+                  <i class="fab fa-facebook" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.instagram.com/roadtochina.ma?igsh=MTVudWdpYXJyNDJpaw==" target="_blank">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://youtube.com/@roadtochina?si=u5WCUhThf77gNuNm" target="_blank">
+                  <i class="fab fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="https://www.tiktok.com/@roadtochina.ma?_r=1&_t=ZT-919CqZ2Nxny" target="_blank">
+                  <i class="fab fa-tiktok" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end info section -->
+
+    <!-- footer section -->
+    <footer class="footer_section">
+      <div class="container">
         <p>
-          نتعاون مع الجامعات المرموقة في جميع أنحاء الصين لتزويدك بأفضل الفرص التعليمية
+          &copy; <span id="displayYear"></span> جميع الحقوق محفوظة لـ
+          <a href="index.html">Road to China</a>
         </p>
       </div>
+    </footer>
+    <!-- footer section -->
 
-      <div class="partners-slider">
-        <div class="partners-track">
-          <!-- First set of universities -->
-          <div class="partner-item">
-            <img src="logos/fudan.png" alt="جامعة فودان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=فد'">
-            <h5>جامعة فودان</h5>
-            <p>شنغهاي</p>
-          </div>
+    <!-- jQuery -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- bootstrap js -->
+    <script src="js/bootstrap.js"></script>
+    <!-- YouTube IFrame Player API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <!-- custom js -->
+    <script src="js/custom.js"></script>
 
-          <div class="partner-item">
-            <img src="logos/zhejiang.png" alt="جامعة تشجيانغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تش'">
-            <h5>جامعة تشجيانغ</h5>
-            <p>هانغتشو</p>
-          </div>
+    <!-- SweetAlert2 for beautiful alerts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-          <div class="partner-item">
-            <img src="logos/nanjing.png" alt="جامعة نانجينغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=نج'">
-            <h5>جامعة نانجينغ</h5>
-            <p>نانجينغ</p>
-          </div>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+      emailjs.init('K3mOYb0jXIEbkrmRv');
 
-          <div class="partner-item">
-            <img src="logos/wuhan.png" alt="جامعة ووهان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=وه'">
-            <h5>جامعة ووهان</h5>
-            <p>ووهان</p>
-          </div>
+      document.getElementById('contact-form').addEventListener('submit', function (event) {
+        event.preventDefault();
 
-          <div class="partner-item">
-            <img src="logos/sun-yat-sen.png" alt="جامعة صن يات صن" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=صص'">
-            <h5>جامعة صن يات صن</h5>
-            <p>غوانغتشو</p>
-          </div>
+        const submitBtn = event.target.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'جاري الإرسال...';
 
-          <div class="partner-item">
-            <img src="logos/harbin.png" alt="معهد هاربين للتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هت'">
-            <h5>معهد هاربين للتكنولوجيا</h5>
-            <p>هاربين</p>
-          </div>
+        const serviceID = 'default_service';
+        const templateID = 'template_qg8rdmq';
 
-          <div class="partner-item">
-            <img src="logos/xian-jiaotong.png" alt="جامعة شيان جياوتونغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شج'">
-            <h5>جامعة شيان جياوتونغ</h5>
-            <p>شيان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/npu.png" alt="جامعة شمال غرب الغوية التقنية" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شغ'">
-            <h5>جامعة شمال غرب الغوية التقنية</h5>
-            <p>شيان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/tongji.png" alt="جامعة تونغجي" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تج'">
-            <h5>جامعة تونغجي</h5>
-            <p>شنغهاي</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/hust.png" alt="جامعة هواتشونغ للعلوم والتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هس'">
-            <h5>جامعة هواتشونغ للعلوم والتكنولوجيا</h5>
-            <p>ووهان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/beijing-normal.png" alt="جامعة بكين العادية" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=بب'">
-            <h5>جامعة بكين العادية</h5>
-            <p>بكين</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/sichuan.png" alt="جامعة سيتشوان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=ست'">
-            <h5>جامعة سيتشوان</h5>
-            <p>تشنغدو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/SU.png" alt="جامعة جنوب شرق" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=جش'">
-            <h5>جامعة جنوب شرق</h5>
-            <p>نانجينغ</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/GUT.png" alt="جامعة غوانغدونغ للتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=غت'">
-            <h5>جامعة غوانغدونغ للتكنولوجيا</h5>
-            <p>غوانغتشو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/ecust.png" alt="جامعة شرق الصين للعلوم والتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شص'">
-            <h5>جامعة شرق الصين للعلوم والتكنولوجيا</h5>
-            <p>شنغهاي</p>
-          </div>
-
-          <!-- Duplicate set for seamless loop -->
-          <div class="partner-item">
-            <img src="logos/fudan.png" alt="جامعة فودان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=فد'">
-            <h5>جامعة فودان</h5>
-            <p>شنغهاي</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/zhejiang.png" alt="جامعة تشجيانغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تش'">
-            <h5>جامعة تشجيانغ</h5>
-            <p>هانغتشو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/nanjing.png" alt="جامعة نانجينغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=نج'">
-            <h5>جامعة نانجينغ</h5>
-            <p>نانجينغ</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/wuhan.png" alt="جامعة ووهان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=وه'">
-            <h5>جامعة ووهان</h5>
-            <p>ووهان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/sun-yat-sen.png" alt="جامعة صن يات صن" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=صص'">
-            <h5>جامعة صن يات صن</h5>
-            <p>غوانغتشو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/harbin.png" alt="معهد هاربين للتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هت'">
-            <h5>معهد هاربين للتكنولوجيا</h5>
-            <p>هاربين</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/xian-jiaotong.png" alt="جامعة شيان جياوتونغ" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شج'">
-            <h5>جامعة شيان جياوتونغ</h5>
-            <p>شيان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/npu.png" alt="جامعة شمال غرب الغوية التقنية" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شغ'">
-            <h5>جامعة شمال غرب الغوية التقنية</h5>
-            <p>شيان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/tongji.png" alt="جامعة تونغجي" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=تج'">
-            <h5>جامعة تونغجي</h5>
-            <p>شنغهاي</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/hust.png" alt="جامعة هواتشونغ للعلوم والتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=هس'">
-            <h5>جامعة هواتشونغ للعلوم والتكنولوجيا</h5>
-            <p>ووهان</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/beijing-normal.png" alt="جامعة بكين العادية" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=بب'">
-            <h5>جامعة بكين العادية</h5>
-            <p>بكين</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/sichuan.png" alt="جامعة سيتشوان" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=ست'">
-            <h5>جامعة سيتشوان</h5>
-            <p>تشنغدو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/SU.png" alt="جامعة جنوب شرق" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=جش'">
-            <h5>جامعة جنوب شرق</h5>
-            <p>نانجينغ</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/GUT.png" alt="جامعة غوانغدونغ للتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=غت'">
-            <h5>جامعة غوانغدونغ للتكنولوجيا</h5>
-            <p>غوانغتشو</p>
-          </div>
-
-          <div class="partner-item">
-            <img src="logos/ecust.png" alt="جامعة شرق الصين للعلوم والتكنولوجيا" loading="lazy"
-              onerror="this.src='https://via.placeholder.com/80x80/2c3e50/ffffff?text=شص'">
-            <h5>جامعة شرق الصين للعلوم والتكنولوجيا</h5>
-            <p>شنغهاي</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- end partners section -->
-
-  <!-- info section -->
-  <section class="info_section layout_padding2">
-    <div class="container">
-      <div class="heading_container heading_center">
-        <h1
-          style="color: white; font-size: 3.5rem; font-weight: 800; margin-bottom: 20px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: fadeInUp 0.8s ease; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;">
-          انضم إلى R2C
-        </h1>
-        <h2
-          style="color: white; font-size: 2.5rem; font-weight: 600; margin-bottom: 40px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); animation: fadeInUp 0.8s ease 0.2s both; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;">
-          لنحقق معاً حلمك الصيني
-        </h2>
-      </div>
-      <div class="row">
-        <div class="col-md-3">
-          <div class="info_logo">
-           <a class="navbar-brand" href="index.html">
-              <span>R2C</span>
-            </a>
-            <p>
-              طريقك السريع إلى الصين
-            </p>
-          </div>
-        </div>
-        <div class="col-md-3">
-          <div class="info_links">
-            <h5>روابط مفيدة</h5>
-            <ul>
-              <li><a href="#index">الرئيسية</a></li>
-              <li><a href="#service">خدماتنا</a></li>
-              <li><a href="#about">من نحن</a></li>
-              <li><a href="#countries">الدول</a></li>
-              <li><a href="#contact">اتصل بنا</a></li>
-            </ul>
-          </div>
-        </div>
-        <div class="col-md-3">
-          <div class="info_contact">
-            <h5>تواصل معنا</h5>
-            <a href="tel:+212628769364">
-              <i class="fas fa-phone" aria-hidden="true"></i>
-              <span dir="ltr">+212 628 769 364</span>
-            </a>
-            <a href="mailto:Contact@RoadtoChina.ma">
-              <i class="fas fa-envelope" aria-hidden="true"></i>
-              <span>Contact@RoadtoChina.ma</span>
-            </a>
-          </div>
-        </div>
-        <div class="col-md-3">
-          <div class="info_form">
-            <h5>تابعنا</h5>
-            <div class="social_box">
-              <a href="https://www.facebook.com/share/17xEhgDxRz/?mibextid=wwXIfr" target="_blank">
-                <i class="fab fa-facebook" aria-hidden="true"></i>
-              </a>
-              <a href="https://www.instagram.com/roadtochina.ma?igsh=MTVudWdpYXJyNDJpaw==" target="_blank">
-                <i class="fab fa-instagram" aria-hidden="true"></i>
-              </a>
-              <a href="https://youtube.com/@roadtochina?si=u5WCUhThf77gNuNm" target="_blank">
-                <i class="fab fa-youtube" aria-hidden="true"></i>
-              </a>
-              <a href="https://www.tiktok.com/@roadtochina.ma?_r=1&_t=ZT-919CqZ2Nxny" target="_blank">
-                <i class="fab fa-tiktok" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- end info section -->
-
-  <!-- footer section -->
-  <footer class="footer_section">
-    <div class="container">
-      <p>
-        &copy; <span id="displayYear"></span> جميع الحقوق محفوظة لـ
-        <a href="index.html">Road to China</a>
-      </p>
-    </div>
-  </footer>
-  <!-- footer section -->
-
-  <!-- jQuery -->
-  <script src="js/jquery-3.7.1.min.js"></script>
-  <!-- bootstrap js -->
-  <script src="js/bootstrap.js"></script>
-  <!-- YouTube IFrame Player API -->
-  <script src="https://www.youtube.com/iframe_api"></script>
-  <!-- custom js -->
-  <script src="js/custom.js"></script>
-
-  <!-- SweetAlert2 for beautiful alerts -->
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-  <!-- EmailJS -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script type="text/javascript">
-    emailjs.init('K3mOYb0jXIEbkrmRv');
-
-    document.getElementById('contact-form').addEventListener('submit', function (event) {
-      event.preventDefault();
-
-      const submitBtn = event.target.querySelector('button[type="submit"]');
-      const originalText = submitBtn.textContent;
-      submitBtn.disabled = true;
-      submitBtn.textContent = 'جاري الإرسال...';
-
-      const serviceID = 'default_service';
-      const templateID = 'template_qg8rdmq';
-
-      emailjs.sendForm(serviceID, templateID, this)
-        .then(() => {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalText;
-          Swal.fire({
-            icon: 'success',
-            title: 'تم الإرسال!',
-            text: 'شكراً لتواصلك معنا. سنرد عليك قريباً!',
-            confirmButtonColor: '#dd2128',
-            confirmButtonText: 'حسناً'
+        emailjs.sendForm(serviceID, templateID, this)
+          .then(() => {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+            Swal.fire({
+              icon: 'success',
+              title: 'تم الإرسال!',
+              text: 'شكراً لتواصلك معنا. سنرد عليك قريباً!',
+              confirmButtonColor: '#dd2128',
+              confirmButtonText: 'حسناً'
+            });
+            document.getElementById('contact-form').reset();
+          }, (err) => {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+            Swal.fire({
+              icon: 'error',
+              title: 'عذراً...',
+              text: 'حدث خطأ! يرجى التواصل معنا مباشرة عبر البريد الإلكتروني أو الواتساب.',
+              confirmButtonColor: '#dd2128',
+              confirmButtonText: 'حسناً'
+            });
           });
-          document.getElementById('contact-form').reset();
-        }, (err) => {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalText;
-          Swal.fire({
-            icon: 'error',
-            title: 'عذراً...',
-            text: 'حدث خطأ! يرجى التواصل معنا مباشرة عبر البريد الإلكتروني أو الواتساب.',
-            confirmButtonColor: '#dd2128',
-            confirmButtonText: 'حسناً'
-          });
-        });
-    });
-  </script>
+      });
+    </script>
 
-  <!-- Floating Buttons -->
-  <div class="floating-buttons">
-    <!-- WhatsApp Button -->
-    <div class="floating-btn-container">
-      <a href="https://wa.me/212628769364" class="floating-btn whatsapp-btn" target="_blank" id="whatsappFloat" aria-label="Contact us on WhatsApp" title="WhatsApp">
-        <i class="fab fa-whatsapp"></i>
-      </a>
-    </div>
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+      <!-- WhatsApp Button -->
+      <div class="floating-btn-container">
+        <a href="https://wa.me/212628769364" class="floating-btn whatsapp-btn" target="_blank" id="whatsappFloat"
+          aria-label="Contact us on WhatsApp" title="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
 
-    <!-- Info Button -->
-    <div class="floating-btn-container">
-      <button class="floating-btn info-btn" onclick="toggleInfoModal()" id="infoFloat" aria-label="Get information about Road to China services" title="Information">
-        <i class="fas fa-info"></i>
-      </button>
-    </div>
-  </div>
-
-  <!-- Info Modal -->
-  <div id="infoModal" class="info-modal">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h3>معلومات R2C</h3>
-        <button class="close-btn" onclick="toggleInfoModal()">
-          <i class="fas fa-times"></i>
+      <!-- Info Button -->
+      <div class="floating-btn-container">
+        <button class="floating-btn info-btn" onclick="toggleInfoModal()" id="infoFloat"
+          aria-label="Get information about Road to China services" title="Information">
+          <i class="fas fa-info"></i>
         </button>
       </div>
-      <div class="modal-body">
-        <!-- Owner Info -->
-        <div class="info-section">
-          <h4><i class="fas fa-user"></i> معلومات المالك</h4>
-          <div
-            style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px; direction: rtl; text-align: right;">
-            <img src="images/owner.jpg" alt="حاتم الصالح"
-              style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #dd2128; box-shadow: 0 4px 12px rgba(0,0,0,0.15); flex-shrink: 0;">
+    </div>
 
-            <div style="flex: 1;">
-              <p><strong>اسم المالك:</strong> حاتم الصالح</p>
-              <p><strong>الخبرة:</strong> متخصص في خدمات السفر إلى الصين</p>
-              <p><strong>الخدمات:</strong> تأشيرات، ترجمة، مرافقة، حجوزات</p>
+    <!-- Info Modal -->
+    <div id="infoModal" class="info-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>معلومات R2C</h3>
+          <button class="close-btn" onclick="toggleInfoModal()">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="modal-body">
+          <!-- Owner Info -->
+          <div class="info-section">
+            <h4><i class="fas fa-user"></i> معلومات المالك</h4>
+            <div
+              style="display: flex; align-items: center; gap: 20px; margin-bottom: 20px; direction: rtl; text-align: right;">
+              <img src="images/owner.jpg" alt="حاتم الصالح"
+                style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #dd2128; box-shadow: 0 4px 12px rgba(0,0,0,0.15); flex-shrink: 0;">
+
+              <div style="flex: 1;">
+                <p><strong>اسم المالك:</strong> حاتم الصالح</p>
+                <p><strong>الخبرة:</strong> متخصص في خدمات السفر إلى الصين</p>
+                <p><strong>الخدمات:</strong> تأشيرات، ترجمة، مرافقة، حجوزات</p>
+              </div>
             </div>
           </div>
-        </div>
 
-        <!-- FAQ -->
-        <div class="info-section">
-          <h4><i class="fas fa-question-circle"></i> أسئلة شائعة</h4>
-          <script type="application/ld+json">
+          <!-- FAQ -->
+          <div class="info-section">
+            <h4><i class="fas fa-question-circle"></i> أسئلة شائعة</h4>
+            <script type="application/ld+json">
           {
             "@context": "https://schema.org",
             "@type": "FAQPage",
@@ -1224,249 +1240,249 @@
             ]
           }
           </script>
-          <div class="faq-item">
-            <button class="faq-question" onclick="toggleFAQ(this)">
-              <span>كم مدة الحصول على التأشيرة؟</span>
-              <span class="plus-minus">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>عادة من 5-10 أيام عمل بعد استكمال جميع المستندات.</p>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <span>كم مدة الحصول على التأشيرة؟</span>
+                <span class="plus-minus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>عادة من 5-10 أيام عمل بعد استكمال جميع المستندات.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <span>هل تقدمون خدمات المرافقة في الصين؟</span>
+                <span class="plus-minus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>نعم، نقدم مرافقة كاملة من المطار إلى السكن وأثناء المعاملات.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <span>ما هي تكاليف الخدمات؟</span>
+                <span class="plus-minus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>الأسعار تختلف حسب نوع الخدمة. تواصل معنا للحصول على عرض سعر.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" onclick="toggleFAQ(this)">
+                <span>هل تساعدون في حجوزات الفنادق؟</span>
+                <span class="plus-minus">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>نعم، نساعد في حجز الفنادق المناسبة بأسعار تنافسية.</p>
+              </div>
             </div>
           </div>
-          <div class="faq-item">
-            <button class="faq-question" onclick="toggleFAQ(this)">
-              <span>هل تقدمون خدمات المرافقة في الصين؟</span>
-              <span class="plus-minus">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>نعم، نقدم مرافقة كاملة من المطار إلى السكن وأثناء المعاملات.</p>
-            </div>
+
+          <!-- Contact Info -->
+          <div class="info-section">
+            <h4><i class="fas fa-phone"></i> معلومات الاتصال</h4>
+            <p><strong>واتساب:</strong> +212 628 769 364</p>
+            <p><strong>البريد:</strong> Contact@RoadtoChina.ma</p>
           </div>
-          <div class="faq-item">
-            <button class="faq-question" onclick="toggleFAQ(this)">
-              <span>ما هي تكاليف الخدمات؟</span>
-              <span class="plus-minus">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>الأسعار تختلف حسب نوع الخدمة. تواصل معنا للحصول على عرض سعر.</p>
-            </div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question" onclick="toggleFAQ(this)">
-              <span>هل تساعدون في حجوزات الفنادق؟</span>
-              <span class="plus-minus">+</span>
-            </button>
-            <div class="faq-answer">
-              <p>نعم، نساعد في حجز الفنادق المناسبة بأسعار تنافسية.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact Info -->
-        <div class="info-section">
-          <h4><i class="fas fa-phone"></i> معلومات الاتصال</h4>
-          <p><strong>واتساب:</strong> +212 628 769 364</p>
-          <p><strong>البريد:</strong> Contact@RoadtoChina.ma</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    function toggleInfoModal() {
-      const modal = document.getElementById('infoModal');
-      modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
-    }
-
-
-    function toggleFAQ(button) {
-      const answer = button.nextElementSibling;
-      const allQuestions = document.querySelectorAll('.faq-question');
-      const allAnswers = document.querySelectorAll('.faq-answer');
-
-      // Close all other FAQs
-      allQuestions.forEach(q => {
-        if (q !== button) {
-          q.classList.remove('active');
-        }
-      });
-
-      allAnswers.forEach(a => {
-        if (a !== answer) {
-          a.classList.remove('show');
-        }
-      });
-
-      // Toggle current FAQ
-      button.classList.toggle('active');
-      answer.classList.toggle('show');
-    }
-
-    // Close modal when clicking outside
-    window.onclick = function (event) {
-      const modal = document.getElementById('infoModal');
-      if (event.target === modal) {
-        modal.style.display = 'none';
-      }
-    }
-  </script>
-
-  <!-- Video Popup Modal -->
-  <div id="videoModal" class="video-modal">
-    <div class="video-modal-content">
-      <div class="video-modal-header">
-        <h3>اكتشف حلم الصين</h3>
-        <span class="video-modal-close" onclick="closeVideoModal()">&times;</span>
-      </div>
-      <div class="video-modal-body">
-        <div class="video-container">
-          <iframe id="modalVideo" src="" title="فيديو حلم الصين" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-          </iframe>
         </div>
       </div>
     </div>
-  </div>
 
-  <script>
-    // Video Modal Functions
-    function openVideoModal() {
-      const modal = document.getElementById('videoModal');
-      const iframe = document.getElementById('modalVideo');
-      iframe.src = 'https://www.youtube-nocookie.com/embed/bJJf12gpdWc?si=qnTi3718En8eJm-f&enablejsapi=1&origin=https://roadtochina.ma&widgetid=1&autoplay=1';
-      modal.style.display = 'block';
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeVideoModal() {
-      const modal = document.getElementById('videoModal');
-      const iframe = document.getElementById('modalVideo');
-      iframe.src = '';
-      modal.style.display = 'none';
-      document.body.style.overflow = 'auto';
-    }
-
-    // Close modal when clicking outside
-    window.onclick = function (event) {
-      const modal = document.getElementById('videoModal');
-      if (event.target == modal) {
-        closeVideoModal();
+    <script>
+      function toggleInfoModal() {
+        const modal = document.getElementById('infoModal');
+        modal.style.display = modal.style.display === 'block' ? 'none' : 'block';
       }
-    }
 
-    // Close modal with Escape key
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') {
-        closeVideoModal();
-      }
-    });
 
-    // Add click handlers to service and carousel buttons
-    document.addEventListener('DOMContentLoaded', function () {
-      // Service section "Read More" buttons
-      const serviceButtons = document.querySelectorAll('.service_section .detail-box a');
-      serviceButtons.forEach(button => {
-        button.addEventListener('click', function (e) {
-          e.preventDefault();
-          openVideoModal();
+      function toggleFAQ(button) {
+        const answer = button.nextElementSibling;
+        const allQuestions = document.querySelectorAll('.faq-question');
+        const allAnswers = document.querySelectorAll('.faq-answer');
+
+        // Close all other FAQs
+        allQuestions.forEach(q => {
+          if (q !== button) {
+            q.classList.remove('active');
+          }
         });
+
+        allAnswers.forEach(a => {
+          if (a !== answer) {
+            a.classList.remove('show');
+          }
+        });
+
+        // Toggle current FAQ
+        button.classList.toggle('active');
+        answer.classList.toggle('show');
+      }
+
+      // Close modal when clicking outside
+      window.onclick = function (event) {
+        const modal = document.getElementById('infoModal');
+        if (event.target === modal) {
+          modal.style.display = 'none';
+        }
+      }
+    </script>
+
+    <!-- Video Popup Modal -->
+    <div id="videoModal" class="video-modal">
+      <div class="video-modal-content">
+        <div class="video-modal-header">
+          <h3>اكتشف حلم الصين</h3>
+          <span class="video-modal-close" onclick="closeVideoModal()">&times;</span>
+        </div>
+        <div class="video-modal-body">
+          <div class="video-container">
+            <iframe id="modalVideo" src="" title="فيديو حلم الصين" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Video Modal Functions
+      function openVideoModal() {
+        const modal = document.getElementById('videoModal');
+        const iframe = document.getElementById('modalVideo');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/bJJf12gpdWc?si=qnTi3718En8eJm-f&enablejsapi=1&origin=https://roadtochina.ma&widgetid=1&autoplay=1';
+        modal.style.display = 'block';
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeVideoModal() {
+        const modal = document.getElementById('videoModal');
+        const iframe = document.getElementById('modalVideo');
+        iframe.src = '';
+        modal.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      }
+
+      // Close modal when clicking outside
+      window.onclick = function (event) {
+        const modal = document.getElementById('videoModal');
+        if (event.target == modal) {
+          closeVideoModal();
+        }
+      }
+
+      // Close modal with Escape key
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          closeVideoModal();
+        }
       });
 
-      // Carousel "Details" buttons
-      const carouselButtons = document.querySelectorAll('.slider_section .detail-box .btn-box a');
-      carouselButtons.forEach(button => {
-        if (button.textContent.includes('تفاصيل') || button.textContent.includes('تفاصيل السياحة') || button.textContent.includes('تفاصيل الدراسة') || button.textContent.includes('تفاصيل الأعمال')) {
+      // Add click handlers to service and carousel buttons
+      document.addEventListener('DOMContentLoaded', function () {
+        // Service section "Read More" buttons
+        const serviceButtons = document.querySelectorAll('.service_section .detail-box a');
+        serviceButtons.forEach(button => {
           button.addEventListener('click', function (e) {
             e.preventDefault();
             openVideoModal();
           });
-        }
+        });
+
+        // Carousel "Details" buttons
+        const carouselButtons = document.querySelectorAll('.slider_section .detail-box .btn-box a');
+        carouselButtons.forEach(button => {
+          if (button.textContent.includes('تفاصيل') || button.textContent.includes('تفاصيل السياحة') || button.textContent.includes('تفاصيل الدراسة') || button.textContent.includes('تفاصيل الأعمال')) {
+            button.addEventListener('click', function (e) {
+              e.preventDefault();
+              openVideoModal();
+            });
+          }
+        });
       });
-    });
-  </script>
+    </script>
 
-  <!-- Floating Buttons Container -->
-  <div class="floating-btn-container">
-    <!-- WhatsApp Button -->
-    <a href="https://wa.me/212628769364?text=مرحباً%20بكم%20في%20رود%20تو%20تشاينا،%20أحتاج%20إلى%20معلومات%20حول%20خدماتكم"
-      class="floating-btn whatsapp-btn" target="_blank" aria-label="تواصل معنا عبر واتساب">
-      <i class="fab fa-whatsapp"></i>
-    </a>
+    <!-- Floating Buttons Container -->
+    <div class="floating-btn-container">
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/212628769364?text=مرحباً%20بكم%20في%20رود%20تو%20تشاينا،%20أحتاج%20إلى%20معلومات%20حول%20خدماتكم"
+        class="floating-btn whatsapp-btn" target="_blank" aria-label="تواصل معنا عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+      </a>
 
-    <!-- Info Button -->
-    <a class="floating-btn info-btn" onclick="openInfoModal()" aria-label="الحصول على مزيد من المعلومات">
-      <i class="fas fa-info-circle"></i>
-    </a>
-  </div>
+      <!-- Info Button -->
+      <a class="floating-btn info-btn" onclick="openInfoModal()" aria-label="الحصول على مزيد من المعلومات">
+        <i class="fas fa-info-circle"></i>
+      </a>
+    </div>
 
-  <!-- Info Modal -->
-  <div id="infoModal" class="info-modal">
-    <div class="info-modal-content">
-      <div class="info-modal-header">
-        <h3>معلومات الاتصال</h3>
-        <span class="info-modal-close" onclick="closeInfoModal()">&times;</span>
-      </div>
-      <div class="info-modal-body">
-        <div class="contact-info">
-          <div class="contact-item">
-            <i class="fas fa-phone"></i>
-            <div>
-              <strong>الهاتف:</strong><br>
-              <a href="tel:+212628769364">+212 628 769 364</a>
+    <!-- Info Modal -->
+    <div id="infoModal" class="info-modal">
+      <div class="info-modal-content">
+        <div class="info-modal-header">
+          <h3>معلومات الاتصال</h3>
+          <span class="info-modal-close" onclick="closeInfoModal()">&times;</span>
+        </div>
+        <div class="info-modal-body">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>الهاتف:</strong><br>
+                <a href="tel:+212628769364">+212 628 769 364</a>
+              </div>
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-envelope"></i>
-            <div>
-              <strong>البريد الإلكتروني:</strong><br>
-              <a href="mailto:info@roadtochina.ma">info@roadtochina.ma</a>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>البريد الإلكتروني:</strong><br>
+                <a href="mailto:info@roadtochina.ma">info@roadtochina.ma</a>
+              </div>
             </div>
-          </div>
-          <div class="contact-item">
-            <i class="fas fa-map-marker-alt"></i>
-            <div>
-              <strong>العنوان:</strong><br>
-              المغرب
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>العنوان:</strong><br>
+                المغرب
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </div>
 
-  <script>
-    // Floating buttons functions
-    function openInfoModal() {
-      document.getElementById('infoModal').style.display = 'block';
-    }
-
-    function closeInfoModal() {
-      document.getElementById('infoModal').style.display = 'none';
-    }
-
-    // Close modal when clicking outside
-    window.onclick = function (event) {
-      const modal = document.getElementById('infoModal');
-      if (event.target === modal) {
-        modal.style.display = 'none';
+    <script>
+      // Floating buttons functions
+      function openInfoModal() {
+        document.getElementById('infoModal').style.display = 'block';
       }
-    }
-  </script>
 
-  <!-- Service Worker Registration -->
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('/sw.js')
-          .then(function (registration) {
-            console.log('ServiceWorker registration successful with scope: ', registration.scope);
-          }, function (err) {
-            console.log('ServiceWorker registration failed: ', err);
-          });
-      });
-    }
-  </script>
+      function closeInfoModal() {
+        document.getElementById('infoModal').style.display = 'none';
+      }
+
+      // Close modal when clicking outside
+      window.onclick = function (event) {
+        const modal = document.getElementById('infoModal');
+        if (event.target === modal) {
+          modal.style.display = 'none';
+        }
+      }
+    </script>
+
+    <!-- Service Worker Registration -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js')
+            .then(function (registration) {
+              console.log('ServiceWorker registration successful with scope: ', registration.scope);
+            }, function (err) {
+              console.log('ServiceWorker registration failed: ', err);
+            });
+        });
+      }
+    </script>
 
 </body>
 
